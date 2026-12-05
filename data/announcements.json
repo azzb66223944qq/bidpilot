@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T18:49:45.713Z",
+  "fetchedAt": "2026-12-05T02:20:28.942Z",
   "source": "ccgp.gov.cn 中央+地方",
   "total": 0,
   "machinery": 0,
@@ -7,11 +7,11 @@
   "errors": [
     {
       "source": "中央·公开招标",
-      "error": "fetch failed"
+      "error": "HTTP 403"
     },
     {
       "source": "中央·竞争性磋商",
-      "error": "fetch failed"
+      "error": "HTTP 403"
     },
     {
       "source": "地方·公开招标",
@@ -19,11 +19,11 @@
     },
     {
       "source": "地方·公开招标第2页",
-      "error": "fetch failed"
+      "error": "HTTP 403"
     },
     {
       "source": "地方·更正公告",
-      "error": "fetch failed"
+      "error": "HTTP 403"
     },
     {
       "source": "地方·中标公告",
